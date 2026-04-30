@@ -1,0 +1,1 @@
+ALTER TABLE ecosystem_reports ADD COLUMN gallery_images TEXT AFTER photo; 
